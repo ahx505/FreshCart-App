@@ -1,0 +1,43 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme {
+    /* Brand Colors */
+    --color-primary: #16A34A;
+    --color-primary-light: #22C55E;
+    --color-primary-dark: #15803D;
+
+    /* Muted / Gray */
+    --color-mute: #6B7280;
+    --color-mute-light: #E5E7EB;
+    --color-mute-lighter: #F3F4F6;
+    --color-mute-lightest: #F9FAFB;
+
+    /* Dark (Footer / Nav) */
+    --color-dark: #1B2738;
+    --color-dark-light: #2D3E50;
+    --color-dark-lighter: #3B4F63;
+
+    /* Accent */
+    --color-accent-orange: #F97316;
+    --color-accent-red: #EF4444;
+
+    /* Rating */
+    --color-star: #F59E0B;
+    --color-star-empty: #D1D5DB;
+
+    /* Discount Badge */
+    --color-discount: #DC2626;
+
+    @keyframes float {
+        0%, 100% {
+            transform: translateY(0);
+        }
+        50% {
+            transform: translateY(-20px);
+        }
+    }
+}
